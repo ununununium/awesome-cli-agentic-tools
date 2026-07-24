@@ -116,6 +116,7 @@ The deepest collection of prediction market CLIs, SDKs, and agent frameworks on 
 | [ElevenLabs CLI](https://github.com/elevenlabs/elevenlabs-python) | 2k | TTS, STT, voice cloning, and audio generation. | `pip install elevenlabs` | Python |
 | [Supabase CLI](https://github.com/supabase/cli) | 1k | Database, Auth, Storage, and Edge Functions management. | `brew install supabase/tap/supabase` | Go |
 | [AgentMail CLI](https://github.com/agentmail-toolkit/agentmail) | — | Email inboxes and transactional email for AI agents. | `pip install agentmail` | Python |
+| [whatbroke](https://github.com/arthi-arumugam-git/whatbroke) | — | Diff an AI agent's behavior between two runs: tool calls, args, cost, outcomes. | `npx whatbroke-cli` | TypeScript |
 
 ---
 
