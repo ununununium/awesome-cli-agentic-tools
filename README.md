@@ -116,6 +116,7 @@ The deepest collection of prediction market CLIs, SDKs, and agent frameworks on 
 | [ElevenLabs CLI](https://github.com/elevenlabs/elevenlabs-python) | 2k | TTS, STT, voice cloning, and audio generation. | `pip install elevenlabs` | Python |
 | [Supabase CLI](https://github.com/supabase/cli) | 1k | Database, Auth, Storage, and Edge Functions management. | `brew install supabase/tap/supabase` | Go |
 | [AgentMail CLI](https://github.com/agentmail-toolkit/agentmail) | — | Email inboxes and transactional email for AI agents. | `pip install agentmail` | Python |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | — | Keyless docs MCP + Ed25519 prepaid spend-only API/MCP for virtual cards, 150+ country eSIMs, and gift cards (zero crypto withdrawals). | `npx -y @imba_wallet/agent-mcp-docs@0.1.5` | TypeScript |
 
 ---
 
